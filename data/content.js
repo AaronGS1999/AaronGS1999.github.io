@@ -52,7 +52,7 @@ window.SITE = {
   },
 
   /* ───────────────────────── Publicaciones ─────────────────────────
-     type: "article" | "review" | "teaching"
+     type: "article" | "review" | "proceedings" (actas de congreso) | "teaching"
      Tu nombre se resalta automáticamente en la lista de autores.        */
   publications: [
     {
@@ -77,6 +77,15 @@ window.SITE = {
       openAccess: true,
       doi: "10.1111/tpj.70685",
       tags: ["NUPTs", "Genome evolution"]
+    },
+    {
+      year: 2025,
+      title: "An experimental comparison of Bayesian network classifiers for duplicability detection",
+      authors: "Sáez-Ruiz AT, Maldonado AD, Carretero-Paulet L, Gálvez-Salido A, Rumí R",
+      journal: "Proceedings of the 13th Workshop on Uncertainty Processing (WUPES'25)",
+      details: "pp. 188–199 · MatfyzPress · ISBN 978-80-7378-525-3",
+      type: "proceedings",
+      tags: ["Bayesian networks", "Gene duplication"]
     },
     {
       year: 2024,
@@ -136,7 +145,7 @@ window.SITE = {
       date: "2026-11",
       title: "T2T gapless genome assembly of the neglected crop *Moringa stenopetala*",
       authors: "Gálvez-Salido A, Martínez Padilla C, Contreras Saavedra P, Ríos Bravo A, Carretero-Paulet L",
-      event: "XV Simposio de Investigación en Ciencias Experimentales",
+      event: { es: "XV Simposio de Investigación en Ciencias Experimentales · Póster y comunicación oral flash", en: "XV Simposio de Investigación en Ciencias Experimentales · Poster and flash talk" },
       poster: "assets/posters/simposio-2026.jpg",
       place: { es: "Almería, España", en: "Almería, Spain" }
     },
@@ -158,8 +167,8 @@ window.SITE = {
     },
     {
       date: "2025-06-04",
-      title: "An experimental comparison of Bayesian Network classifiers for duplicability detection",
-      authors: "Sáez Ruiz AT, Maldonado AD, Carretero-Paulet L, Gálvez-Salido A, Rumí R",
+      title: "An experimental comparison of Bayesian network classifiers for duplicability detection",
+      authors: "Sáez-Ruiz AT, Maldonado AD, Carretero-Paulet L, Gálvez-Salido A, Rumí R",
       event: "13th Workshop on Uncertainty Processing (WUPES '25)",
       place: "Třešť, Czech Republic"
     },
@@ -290,7 +299,7 @@ window.SITE = {
   /* ───────────────────────── Formación ───────────────────────── */
   education: [
     {
-      degree: { es: "Doctorado (en curso)", en: "PhD (in progress)" },
+      degree: { es: "Doctorado en Biotecnología y Bioprocesos Industriales Aplicados a la Agroalimentación y Medioambiente (en curso)", en: "PhD Program in Biotechnology and Industrial Bioprocesses Applied to Agri-Food and Environment (in progress)" },
       institution: { es: "Universidad de Almería", en: "University of Almería" },
       period: "2025 –"
     },
@@ -372,7 +381,7 @@ window.SITE = {
   /* ───────────────────────── Trayectoria (línea del tiempo) ─────────────────────────
      date: "AAAA-MM"   ·   cat: "research" | "education" | "teaching" | "publication" | "conference" | "outreach" | "review" | "course" | "other" */
   timeline: [
-    { date: "2026-11", cat: "conference",  text: "T2T gapless genome assembly of the neglected crop *Moringa stenopetala* · XV Simposio de Investigación en Ciencias Experimentales (Almería)" },
+    { date: "2026-11", cat: "conference",  text: { es: "T2T gapless genome assembly of the neglected crop *Moringa stenopetala* · Póster y comunicación oral flash · XV Simposio de Investigación en Ciencias Experimentales (Almería)", en: "T2T gapless genome assembly of the neglected crop *Moringa stenopetala* · Poster and flash talk · XV Simposio de Investigación en Ciencias Experimentales (Almería)" } },
     { date: "2026-07", cat: "conference",  text: "Uncovering plastid-mitochondria DNA exchange and genome rearrangements in two economically important *Moringa* species (Moringaceae) · XVIII Meeting of Plant Molecular Biology (Bilbao)" },
     { date: "2026-06", cat: "teaching",      text: { es: "TFG codirigido: Secuenciación, ensamblaje y anotación de los genomas mitocondriales de *Moringa oleifera* y *M. stenopetala* · Pablo Contreras Saavedra · Grado en Biotecnología (Universidad de Almería)", en: "Co-supervised BSc thesis: Secuenciación, ensamblaje y anotación de los genomas mitocondriales de *Moringa oleifera* y *M. stenopetala* · Pablo Contreras Saavedra · BSc Biotechnology (University of Almería)" } },
     { date: "2026-06", cat: "teaching",      text: { es: "TFG codirigido: Ensamblaje *de novo*, anotación y análisis comparativo de los plastomas de *Moringa stenopetala* y *M. oleifera* · Carmen Martínez Padilla · Grado en Biotecnología (Universidad de Almería)", en: "Co-supervised BSc thesis: Ensamblaje *de novo*, anotación y análisis comparativo de los plastomas de *Moringa stenopetala* y *M. oleifera* · Carmen Martínez Padilla · BSc Biotechnology (University of Almería)" } },
@@ -382,7 +391,8 @@ window.SITE = {
     { date: "2026-02", cat: "publication", text: "Nuclear DNA of plastid origin (NUPTs), neglected driver of genome variation and evolutionary innovation · The Plant Journal" },
     { date: "2025-11", cat: "conference",  text: "Characterisation of *Moringa stenopetala* organellar genomes · XIV Simposio de Investigación en Ciencias Experimentales (Almería)" },
     { date: "2025-09", cat: "review",       text: { es: "Revisor para BMC Genomics", en: "Reviewer for BMC Genomics" } },
-    { date: "2025-06", cat: "conference",  text: "An experimental comparison of Bayesian Network classifiers for duplicability detection · 13th Workshop on Uncertainty Processing, WUPES '25 (Třešť)" },
+    { date: "2025-06", cat: "publication", text: { es: "An experimental comparison of Bayesian network classifiers for duplicability detection · Actas de WUPES'25 (MatfyzPress), pp. 188–199", en: "An experimental comparison of Bayesian network classifiers for duplicability detection · WUPES'25 proceedings (MatfyzPress), pp. 188–199" } },
+    { date: "2025-06", cat: "conference",  text: "An experimental comparison of Bayesian network classifiers for duplicability detection · 13th Workshop on Uncertainty Processing, WUPES '25 (Třešť)" },
     { date: "2025-04", cat: "research",    text: { es: "Contrato predoctoral · Universidad de Almería, grupo BIO-359 PlantEVOLGEN", en: "PhD contract · University of Almería, BIO-359 PlantEVOLGEN group" } },
     { date: "2025-02", cat: "education",   text: { es: "Máster Universitario en Bioinformática y Bioestadística · Universitat Oberta de Catalunya", en: "MSc in Bioinformatics and Biostatistics · Universitat Oberta de Catalunya" } },
     { date: "2024-12", cat: "publication", text: "Automatic counting and identification of two *Drosophila melanogaster* (Diptera: Drosophilidae) morphs with image-recognition artificial intelligence · The Canadian Entomologist" },

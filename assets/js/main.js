@@ -18,9 +18,9 @@
       "nav.about": "Sobre mí", "nav.publications": "Publicaciones", "nav.software": "Software",
       "nav.notebooks": "Cuadernos", "nav.conferences": "Congresos", "nav.timeline": "Trayectoria", "nav.contact": "Contacto",  "about.title": "Sobre mí",
       "about.interests": "Intereses", "about.education": "Formación",  "pubs.title": "Publicaciones", "pubs.search": "Buscar",
-      "pubs.all": "Todas", "pubs.article": "Artículos", "pubs.review": "Revisiones", "pubs.teaching": "Docencia",
+      "pubs.all": "Todas", "pubs.article": "Artículos", "pubs.review": "Revisiones", "pubs.proceedings": "Actas", "pubs.teaching": "Docencia",
       "pubs.empty": "No hay resultados para esa búsqueda.",
-      "one.article": "Artículo", "one.review": "Revisión", "one.teaching": "Docencia",  "soft.title": "Aplicaciones y software", 
+      "one.article": "Artículo", "one.review": "Revisión", "one.proceedings": "Actas de congreso", "one.teaching": "Docencia",  "soft.title": "Aplicaciones y software", 
       "nb.title": "Cuadernos de Google Colab",  "nb.open": "Abrir en Colab",  "conf.title": "Congresos",  "proj.title": "Proyectos", "proj.current": "En curso",
       "teach.title": "Docencia", "out.title": "Divulgación", "serv.title": "Revisión", "tfg.title": "Trabajos Fin de Grado codirigidos",  "tl.title": "Trayectoria", "tl.all": "Todo",
       "tl.more": "Ver todo", "tl.less": "Ver menos",
@@ -38,9 +38,9 @@
       "nav.about": "About", "nav.publications": "Publications", "nav.software": "Software",
       "nav.notebooks": "Notebooks", "nav.conferences": "Conferences", "nav.timeline": "Timeline", "nav.contact": "Contact",  "about.title": "About",
       "about.interests": "Interests", "about.education": "Education",  "pubs.title": "Publications", "pubs.search": "Search",
-      "pubs.all": "All", "pubs.article": "Articles", "pubs.review": "Reviews", "pubs.teaching": "Teaching",
+      "pubs.all": "All", "pubs.article": "Articles", "pubs.review": "Reviews", "pubs.proceedings": "Proceedings", "pubs.teaching": "Teaching",
       "pubs.empty": "No results for that search.",
-      "one.article": "Article", "one.review": "Review", "one.teaching": "Teaching",  "soft.title": "Apps and software", 
+      "one.article": "Article", "one.review": "Review", "one.proceedings": "Conference paper", "one.teaching": "Teaching",  "soft.title": "Apps and software", 
       "nb.title": "Google Colab notebooks",  "nb.open": "Open in Colab",  "conf.title": "Conferences",  "proj.title": "Projects", "proj.current": "Ongoing",
       "teach.title": "Teaching", "out.title": "Outreach", "serv.title": "Peer review", "tfg.title": "Co-supervised Bachelor's theses",  "tl.title": "Timeline", "tl.all": "All",
       "tl.more": "Show all", "tl.less": "Show less",
@@ -160,7 +160,7 @@
   /* ─────────── Publicaciones ─────────── */
   var pubState = { type: "all", q: "" };
   function renderPubFilter() {
-    var types = ["all", "article", "review", "teaching"].filter(function (t) {
+    var types = ["all", "article", "review", "proceedings", "teaching"].filter(function (t) {
       return t === "all" || S.publications.some(function (p) { return p.type === t; });
     });
     $("#pubFilter").innerHTML = types.map(function (t) {
@@ -196,7 +196,7 @@
     return '<article class="pub">' +
       '<h3 class="pub__title">' + rich(p.title) + "</h3>" +
       '<p class="pub__authors">' + hlMe(p.authors) + "</p>" +
-      '<p class="pub__venue"><em>' + esc(p.journal) + "</em>" + (p.details ? ", " + esc(p.details) : "") + "</p>" +
+      '<p class="pub__venue"><em>' + esc(p.journal) + "</em>" + (p.details ? ", " + esc(p.details).replace(/((?:ISBN|ISSN)\s[0-9Xx-]+)/g, '<span class="nowrap">$1</span>') : "") + "</p>" +
       '<div class="pub__meta">' + badges + links.join("") + "</div>" +
       "</article>";
   }
