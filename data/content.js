@@ -190,9 +190,20 @@ window.SITE = {
   ],
 
   /* ───────────────────────── Aplicaciones y software ─────────────────────────
-     icon: "map" | "ai" | "cell" | "dna" | "calc" | "chromosome" | "code"
+     icon: "map" | "ai" | "cell" | "dna" | "calc" | "chromosome" | "synteny" | "code"
      color: cualquier color CSS para el icono                                    */
   software: [
+    {
+      name: "SPOT",
+      icon: "synteny", color: "#30b0c7",
+      year: 2026,
+      description: {
+        es: "Synteny-based Positional Orthology Test. Indica qué ortogrupos de OrthoFinder compartidos por dos especies ocupan la misma posición en ambos genomas. Sirve para genes, ARN no codificantes, elementos transponibles y NUMTs/NUPTs, como aplicación de escritorio (macOS y Linux) o desde la línea de comandos.",
+        en: "Synteny-based Positional Orthology Test. Tells which OrthoFinder orthogroups shared by two species sit at the same position in both genomes. Works for genes, non-coding RNAs, transposable elements and NUMTs/NUPTs, as a desktop app (macOS and Linux) or from the command line."
+      },
+      stack: ["Python", "PySide6", "OrthoFinder", "minimap2", "SyRI"],
+      repo: "https://github.com/AaronGS1999/SPOT"
+    },
     {
       name: "AlgarroMap",
       icon: "map", color: "#34c759",

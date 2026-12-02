@@ -73,6 +73,7 @@
     dna: '<svg viewBox="0 0 24 24"><path d="M7 3c0 6 10 6 10 12 0 3-2 5-2 6M17 3c0 6-10 6-10 12 0 3 2 5 2 6M8.5 7h7M8.5 17h7M10 12h4"/></svg>',
     calc: '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg>',
     chromosome: '<svg viewBox="0 0 24 24"><path d="M8 3c-2 2-2 7 1.5 9C6 14 6 19 8 21M16 3c2 2 2 7-1.5 9 3.5 2 3.5 7 1.5 9M9.5 12h5"/></svg>',
+    synteny: '<svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="3.5" rx="1.75"/><rect x="3" y="17" width="18" height="3.5" rx="1.75"/><path d="M7 7l3 10M12 7l-4 10M17 7v10"/></svg>',
     code: '<svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>',
     notebook: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 3v18M11.5 8l2 2-2 2M14.5 12h1.5"/></svg>'
   };
@@ -203,13 +204,15 @@
 
   /* ─────────── Software ─────────── */
   function renderSoftware() {
+    // Tarjetas anchas (2 por fila) al principio, de modo que el resto llene filas completas de 3
+    var wide = [0, 4, 2][S.software.length % 3];
     $("#softList").innerHTML = S.software.map(function (s, i) {
       var links = [];
       if (s.demo) links.push(ext(s.demo, ui("l.demo")));
       if (s.repo) links.push(ext(s.repo, ui("l.repo")));
       if (s.paper) links.push(ext(s.paper, ui("l.paper")));
       (s.extra || []).forEach(function (e) { links.push(ext(e.url, tr(e.label))); });
-      return '<article class="card reveal' + (i < 2 ? " card--wide" : "") + '">' +
+      return '<article class="card reveal' + (i < wide ? " card--wide" : "") + '">' +
         '<div class="card__icon" style="background:' + esc(s.color || "var(--accent)") + '">' + (ICON[s.icon] || ICON.code) + "</div>" +
         '<div class="card__head"><h3 class="card__title">' + esc(tr(s.name)) + "</h3>" + (s.year ? '<span class="card__year">' + s.year + "</span>" : "") + "</div>" +
         '<p class="card__desc">' + rich(tr(s.description)) + "</p>" +
