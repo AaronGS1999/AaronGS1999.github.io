@@ -285,7 +285,7 @@
     $("#projList").innerHTML = S.projects.map(function (p) {
       return '<article class="project reveal"><div>' +
         '<h3 class="project__title">' + rich(tr(p.title)) + "</h3>" +
-        '<p class="project__meta"><span>' + esc(tr(p.funder)) + "</span><span>" + esc(p.code) + "</span><span>" + esc(tr(p.institution)) + "</span></p>" +
+        '<p class="project__meta">' + [tr(p.funder), p.code, tr(p.institution)].filter(Boolean).map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") + "</p>" +
         '</div><div class="project__side"><div class="project__period">' + esc(p.period) + "</div>" +
         '<div class="project__role">' + esc(tr(p.role)) + "</div>" +
         (p.current ? '<div class="live">' + esc(ui("proj.current")) + "</div>" : "") +

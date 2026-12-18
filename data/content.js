@@ -296,6 +296,16 @@ window.SITE = {
     },
     {
       title: {
+        es: "Genómica del algarrobo (*Ceratonia siliqua*), un cultivo huérfano con gran potencial para mitigar el impacto del cambio climático sobre la sostenibilidad de los agroecosistemas subdesérticos de Marruecos (KharnoubGen)",
+        en: "Genomics of carob (*Ceratonia siliqua*), an orphan crop with great potential to mitigate the impact of climate change on the sustainability of semi-desert agroecosystems in Morocco (KharnoubGen)"
+      },
+      funder: { es: "Plan Propio de Cooperación Internacional 2025 · Universidad de Almería", en: "International Cooperation Plan 2025 · University of Almería" },
+      institution: { es: "Universidad de Almería, Université Sultan Moulay Slimane y CRRAT-INRA (Beni Mellal, Marruecos)", en: "University of Almería, Université Sultan Moulay Slimane and CRRAT-INRA (Beni Mellal, Morocco)" },
+      period: "2025 – 2026",
+      role: { es: "Miembro del equipo", en: "Team member" }
+    },
+    {
+      title: {
         es: "Efecto de la melatonina sobre la maduración y poscosecha de frutos y hortalizas",
         en: "Effect of melatonin on ripening and post-harvest of fruits and vegetables"
       },
@@ -402,6 +412,7 @@ window.SITE = {
     { date: "2026-02", cat: "publication", text: "Nuclear DNA of plastid origin (NUPTs), neglected driver of genome variation and evolutionary innovation · The Plant Journal" },
     { date: "2025-11", cat: "conference",  text: "Characterisation of *Moringa stenopetala* organellar genomes · XIV Simposio de Investigación en Ciencias Experimentales (Almería)" },
     { date: "2025-09", cat: "review",       text: { es: "Revisor para BMC Genomics", en: "Reviewer for BMC Genomics" } },
+    { date: "2025-09", cat: "research",    text: { es: "Proyecto de cooperación KharnoubGen: genómica del algarrobo en Marruecos · Universidad de Almería, Université Sultan Moulay Slimane y CRRAT-INRA", en: "KharnoubGen cooperation project: carob genomics in Morocco · University of Almería, Université Sultan Moulay Slimane and CRRAT-INRA" } },
     { date: "2025-06", cat: "publication", text: { es: "An experimental comparison of Bayesian network classifiers for duplicability detection · Actas de WUPES'25 (MatfyzPress), pp. 188–199", en: "An experimental comparison of Bayesian network classifiers for duplicability detection · WUPES'25 proceedings (MatfyzPress), pp. 188–199" } },
     { date: "2025-06", cat: "conference",  text: "An experimental comparison of Bayesian network classifiers for duplicability detection · 13th Workshop on Uncertainty Processing, WUPES '25 (Třešť)" },
     { date: "2025-04", cat: "research",    text: { es: "Contrato predoctoral · Universidad de Almería, grupo BIO-359 PlantEVOLGEN", en: "PhD contract · University of Almería, BIO-359 PlantEVOLGEN group" } },
