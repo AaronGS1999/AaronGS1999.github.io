@@ -60,7 +60,7 @@ window.SITE = {
       title: "Manual de Prácticas de Genómica. Aprende genómica en 18 sesiones prácticas empleando herramientas bioinformáticas y repositorios de datos ómicos",
       authors: "Carretero-Paulet L, Gálvez-Salido A",
       journal: "Editorial Universidad de Almería",
-      details: "160 pp. · ISBN 978-84-1351-512-0",
+      details: "Textos Docentes n.º 256 · 160 pp. · ISBN 978-84-1351-512-0",
       type: "book",
       url: "https://editorial.ual.es/libro/manual-de-practicas-de-genomica_202984/",
       urlLabel: { es: "Ver en la editorial", en: "Publisher page" },
