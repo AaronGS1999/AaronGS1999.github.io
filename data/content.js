@@ -52,9 +52,20 @@ window.SITE = {
   },
 
   /* ───────────────────────── Publicaciones ─────────────────────────
-     type: "article" | "review" | "proceedings" (actas de congreso) | "teaching"
+     type: "article" | "review" | "proceedings" (actas de congreso) | "book" (libro) | "teaching"
      Tu nombre se resalta automáticamente en la lista de autores.        */
   publications: [
+    {
+      year: 2026,
+      title: "Manual de Prácticas de Genómica. Aprende genómica en 18 sesiones prácticas empleando herramientas bioinformáticas y repositorios de datos ómicos",
+      authors: "Carretero-Paulet L, Gálvez-Salido A",
+      journal: "Editorial Universidad de Almería",
+      details: "160 pp. · ISBN 978-84-1351-512-0",
+      type: "book",
+      url: "https://editorial.ual.es/libro/manual-de-practicas-de-genomica_202984/",
+      urlLabel: { es: "Ver en la editorial", en: "Publisher page" },
+      tags: ["Genómica", "Bioinformática", "Docencia", "Genomics", "Bioinformatics", "Teaching"]
+    },
     {
       year: 2026,
       title: "Analysis of Biological Images and Quantitative Monitoring Using Deep Learning and Computer Vision",
@@ -402,6 +413,7 @@ window.SITE = {
   /* ───────────────────────── Trayectoria (línea del tiempo) ─────────────────────────
      date: "AAAA-MM"   ·   cat: "research" | "education" | "teaching" | "publication" | "conference" | "outreach" | "review" | "course" | "other" */
   timeline: [
+    { date: "2026-12", cat: "publication", text: { es: "Manual de Prácticas de Genómica · Editorial Universidad de Almería", en: "Manual de Prácticas de Genómica (genomics practical handbook) · Editorial Universidad de Almería" } },
     { date: "2026-11", cat: "conference",  text: { es: "T2T gapless genome assembly of the neglected crop *Moringa stenopetala* · Póster y comunicación oral flash · XV Simposio de Investigación en Ciencias Experimentales (Almería)", en: "T2T gapless genome assembly of the neglected crop *Moringa stenopetala* · Poster and flash talk · XV Simposio de Investigación en Ciencias Experimentales (Almería)" } },
     { date: "2026-07", cat: "conference",  text: "Uncovering plastid-mitochondria DNA exchange and genome rearrangements in two economically important *Moringa* species (Moringaceae) · XVIII Meeting of Plant Molecular Biology (Bilbao)" },
     { date: "2026-06", cat: "teaching",      text: { es: "TFG codirigido: Secuenciación, ensamblaje y anotación de los genomas mitocondriales de *Moringa oleifera* y *M. stenopetala* · Pablo Contreras Saavedra · Grado en Biotecnología (Universidad de Almería)", en: "Co-supervised BSc thesis: Secuenciación, ensamblaje y anotación de los genomas mitocondriales de *Moringa oleifera* y *M. stenopetala* · Pablo Contreras Saavedra · BSc Biotechnology (University of Almería)" } },
